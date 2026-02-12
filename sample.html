@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yogesh Patil | Android Developer</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png" />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <div class="logo-circle">
+          <span>YP</span>
+        </div>
+        <span class="brand-text">Yogesh <span class="brand-highlight">Patil</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3">
+            <a href="YogeshPatilResume.pdf" download class="btn btn-resume">
+              <i class="fas fa-download me-2"></i>Resume
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-8 mx-auto text-center">
+          <div class="hero-content">
+            <div class="hero-badge">Android Developer</div>
+            <h1 class="hero-title">Hi, I'm <span class="text-gradient">Yogesh Patil</span></h1>
+            <div class="typing-container">
+              <h2 class="hero-subtitle">
+                Building <span class="typing-text"></span>
+                <span class="cursor">|</span>
+              </h2>
+            </div>
+            <p class="hero-description">
+              With 3+ years of expertise in Android & React Native development,
+              I create high-performance mobile applications that deliver exceptional user experiences.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary btn-lg me-3">
+                <i class="fas fa-code me-2"></i>View Projects
+              </a>
+              <a href="#contact" class="btn btn-outline btn-lg">
+                <i class="fas fa-paper-plane me-2"></i>Get in Touch
+              </a>
+            </div>
+
+            <!-- Code Stats Section -->
+            <div class="code-stats">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-code"></i>
+                </div>
+                <div class="stat-content">
+                  <h3><span class="counter" data-count="50000">0</span>+</h3>
+                  <p>Lines of Code</p>
+                </div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="stat-content">
+                  <h3><span class="counter" data-count="15">0</span>+</h3>
+                  <p>Apps Developed</p>
+                </div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-content">
+                  <h3><span class="counter" data-count="10">0</span>+</h3>
+                  <p>Happy Clients</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Tech Bubbles -->
+    <div class="tech-float-container">
+      <div class="floating-tech">
+        <div class="tech-bubble">
+          <i class="fab fa-android"></i>
+          <span class="tech-tooltip">Android</span>
+        </div>
+        <div class="tech-bubble">
+          <i class="bi bi-kotlin kotlin-icon"></i>
+          <span class="tech-tooltip">Kotlin</span>
+        </div>
+        <div class="tech-bubble">
+          <i class="fab fa-react"></i>
+          <span class="tech-tooltip">React Native</span>
+        </div>
+        <div class="tech-bubble">
+          <i class="bi bi-firebase firebase-icon"></i>
+          <span class="tech-tooltip">Firebase</span>
+        </div>
+        <div class="tech-bubble">
+          <i class="fab fa-java"></i>
+          <span class="tech-tooltip">Java</span>
+        </div>
+        <div class="tech-bubble">
+          <i class="fas fa-database"></i>
+          <span class="tech-tooltip">SQLite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+        <p class="section-subtitle">Get to know me better</p>
+      </div>
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="about-card">
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-number" data-count="3">0</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-count="15">0</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-count="10">0</div>
+                <div class="stat-label">Happy Clients</div>
+              </div>
+            </div>
+            <p class="about-text">
+              I'm a passionate Android Developer with over 3 years of hands-on experience in building innovative
+              mobile solutions. My expertise includes native Android development with Kotlin/Java and cross-platform
+              development with React Native.
+            </p>
+            <div class="about-features">
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-rocket"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>High Performance</h4>
+                  <p>Optimized apps for speed and efficiency</p>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Reliable & Secure</h4>
+                  <p>Enterprise-grade security implementation</p>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-paint-brush"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Beautiful UI/UX</h4>
+                  <p>User-centric, pixel-perfect designs</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-cta">
+              <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="skills-preview">
+            <h3>Core Expertise</h3>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Android Development</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>React Native</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Kotlin/Java</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Firebase & APIs</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+        <p class="section-subtitle">Technologies I work with</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-android"></i>
+          </div>
+          <h3>Android Development</h3>
+          <p>Expert in native Android development with Kotlin, Java, Jetpack Compose, and MVVM architecture.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Kotlin</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Jetpack</span>
+            <span class="skill-tag">MVVM</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-react"></i>
+          </div>
+          <h3>Cross-Platform</h3>
+          <p>Building hybrid apps with React Native, custom libraries, and native module integration.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">React Native</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">NPM</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Backend & Database</h3>
+          <p>Firebase integration, REST APIs, SQLite, and real-time database solutions.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Firebase</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Work <span class="text-gradient">Experience</span></h2>
+        <p class="section-subtitle">My professional journey</p>
+      </div>
+      <div class="timeline-container">
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item left">
+            <div class="timeline-date">May 2024 - Present</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3>Android Developer</h3>
+                  <h4>Nepra Environmental Solutions</h4>
+                </div>
+                <ul class="timeline-list">
+                  <li><i class="fas fa-check"></i> Developed OCR-based Android applications with regex text processing</li>
+                  <li><i class="fas fa-check"></i> Created custom Android & React Native libraries</li>
+                  <li><i class="fas fa-check"></i> Integrated WebRTC for real-time communication</li>
+                  <li><i class="fas fa-check"></i> Published apps on Play Store with Firebase integration</li>
+                </ul>
+                <div class="timeline-tech">
+                  <span>Kotlin</span>
+                  <span>React Native</span>
+                  <span>Firebase</span>
+                  <span>WebRTC</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item right">
+            <div class="timeline-date">Oct 2023 - Apr 2024</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3>Android Developer</h3>
+                  <h4>Nepra Resources Management</h4>
+                </div>
+                <ul class="timeline-list">
+                  <li><i class="fas fa-check"></i> Built location-based apps with Google Maps APIs</li>
+                  <li><i class="fas fa-check"></i> Implemented face detection using Huawei ML Kit</li>
+                  <li><i class="fas fa-check"></i> REST API integration and Play Store publishing</li>
+                  <li><i class="fas fa-check"></i> Performance optimization and bug fixing</li>
+                </ul>
+                <div class="timeline-tech">
+                  <span>Kotlin</span>
+                  <span>Google APIs</span>
+                  <span>ML Kit</span>
+                  <span>REST APIs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item left">
+            <div class="timeline-date">Jan 2022 - Jul 2023</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3>Android Developer</h3>
+                  <h4>Helsy Infotech</h4>
+                </div>
+                <ul class="timeline-list">
+                  <li><i class="fas fa-check"></i> Developed Android apps with Java & Kotlin</li>
+                  <li><i class="fas fa-check"></i> UI/UX design with XML & Jetpack Compose</li>
+                  <li><i class="fas fa-check"></i> Google AdMob integration</li>
+                  <li><i class="fas fa-check"></i> Cross-functional team collaboration</li>
+                </ul>
+                <div class="timeline-tech">
+                  <span>Java</span>
+                  <span>Kotlin</span>
+                  <span>AdMob</span>
+                  <span>Jetpack</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+        <p class="section-subtitle">Some of my recent work</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="OCR App" class="img-fluid">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-badge">Featured</div>
+            <h3>OCR-Based Android App</h3>
+            <p>Advanced OCR application for book page scanning with regex text processing and Excel export.</p>
+            <div class="project-tech">
+              <span>Kotlin</span>
+              <span>OCR</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="React Native" class="img-fluid">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-npm"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-badge">Open Source</div>
+            <h3>React Native OCR Library</h3>
+            <p>Cross-platform OCR library published to npm with custom text processing and regex support.</p>
+            <div class="project-tech">
+              <span>React Native</span>
+              <span>NPM</span>
+              <span>TypeScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Location App" class="img-fluid">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-google-play"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-badge">Live</div>
+            <h3>Location-Based Service App</h3>
+            <p>Real-time location tracking with Google Maps integration and geocoding services.</p>
+            <div class="project-tech">
+              <span>Google Maps</span>
+              <span>Kotlin</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+        <p class="section-subtitle">Let's work together</p>
+      </div>
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="contact-methods">
+              <a href="mailto:yogeshpatilbmp@gmail.com" class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="method-content">
+                  <h4>Email</h4>
+                  <p>yogeshpatilbmp@gmail.com</p>
+                </div>
+              </a>
+              <a href="tel:+916353546142" class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="method-content">
+                  <h4>Phone</h4>
+                  <p>+91 6353546142</p>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/yogesh-patil-03473b1b9/" target="_blank" class="contact-method">
+                <div class="method-icon">
+                  <i class="fab fa-linkedin"></i>
+                </div>
+                <div class="method-content">
+                  <h4>LinkedIn</h4>
+                  <p>Connect professionally</p>
+                </div>
+              </a>
+              <a href="https://github.com/YogeshPatil24" target="_blank" class="contact-method">
+                <div class="method-icon">
+                  <i class="fab fa-github"></i>
+                </div>
+                <div class="method-content">
+                  <h4>GitHub</h4>
+                  <p>View my projects</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="contact-form">
+            <h3>Send Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Subject" required>
+              </div>
+              <div class="form-group">
+                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg w-100">
+                <i class="fas fa-paper-plane me-2"></i>Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="logo-circle">
+            <span>YP</span>
+          </div>
+          <span class="brand-text">Yogesh <span class="brand-highlight">Patil</span></span>
+        </div>
+        <p class="footer-tagline">Android Developer & Mobile App Specialist</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/yogesh-patil-03473b1b9/" class="social-icon" target="_blank">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/YogeshPatil24" class="social-icon" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:yogeshpatilbmp@gmail.com" class="social-icon">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <p class="footer-copyright">© 2024 Yogesh Patil. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-to-top" class="scroll-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

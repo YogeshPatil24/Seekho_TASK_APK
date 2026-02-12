@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogesh Patil - Android Developer LinkedIn Banner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #1a365d;
+            margin-bottom: 15px;
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #4a5568;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+        }
+        
+        .banner-container {
+            width: 1584px;
+            height: 396px;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+            margin: 0 auto;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .banner-content {
+            display: flex;
+            height: 100%;
+            position: relative;
+            z-index: 2;
+            padding: 30px 50px;
+        }
+        
+        .left-section {
+            width: 65%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: left;
+            padding-right: 40px;
+        }
+        
+        .right-section {
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .name-title-container {
+            margin-bottom: 35px;
+        }
+        
+        .name {
+            color: white;
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 5px;
+            letter-spacing: -0.5px;
+            background: linear-gradient(90deg, #fff 0%, #a5d8ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .title {
+            color: #4ecdc4;
+            font-size: 34px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            letter-spacing: -0.3px;
+        }
+        
+        .title-tagline {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 18px;
+            font-weight: 400;
+            font-family: 'Roboto Mono', monospace;
+        }
+        
+        .skills-container {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .skills-title {
+            color: #fff;
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .skills-title i {
+            color: #4ecdc4;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 12px 15px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .skill-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+        }
+        
+        .skill-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: white;
+        }
+        
+        .java-icon {
+            background: linear-gradient(135deg, #f89820 0%, #e76f00 100%);
+        }
+        
+        .kotlin-icon {
+            background: linear-gradient(135deg, #7F52FF 0%, #5E35B1 100%);
+        }
+        
+        .firebase-icon {
+            background: linear-gradient(135deg, #FFCA28 0%, #FFA000 100%);
+        }
+        
+        .compose-icon {
+            background: linear-gradient(135deg, #4285F4 0%, #0d47a1 100%);
+        }
+        
+        .android-icon {
+            background: linear-gradient(135deg, #3ddc84 0%, #1b5e20 100%);
+        }
+        
+        .skill-name {
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        
+        .contact-info {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .contact-title {
+            color: #1e5799;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            background: #f7fafc;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            background: #edf2f7;
+            transform: translateX(5px);
+        }
+        
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #1e5799 0%, #0a3d62 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: white;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        
+        .contact-text {
+            font-size: 15px;
+            color: #2d3748;
+            font-weight: 500;
+            word-break: break-all;
+        }
+        
+        .floating-element {
+            position: absolute;
+            z-index: 1;
+        }
+        
+        .floating-circle-1 {
+            width: 120px;
+            height: 120px;
+            background: rgba(78, 205, 196, 0.15);
+            border-radius: 50%;
+            top: -40px;
+            right: 150px;
+        }
+        
+        .floating-circle-2 {
+            width: 80px;
+            height: 80px;
+            background: rgba(30, 87, 153, 0.2);
+            border-radius: 50%;
+            bottom: 30px;
+            left: 100px;
+        }
+        
+        .android-badge {
+            position: absolute;
+            bottom: 30px;
+            right: 40px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            padding: 12px 20px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .android-badge i {
+            font-size: 28px;
+            color: #3ddc84;
+        }
+        
+        .android-badge span {
+            color: white;
+            font-weight: 600;
+            font-size: 18px;
+        }
+        
+        .pattern-dots {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            z-index: 1;
+            opacity: 0.5;
+        }
+        
+        .controls {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #1e5799 0%, #0a3d62 100%);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            box-shadow: 0 5px 15px rgba(30, 87, 153, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(30, 87, 153, 0.4);
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #4ecdc4 0%, #2a9d8f 100%);
+            box-shadow: 0 5px 15px rgba(78, 205, 196, 0.3);
+        }
+        
+        .download-btn:hover {
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.4);
+        }
+        
+        .theme-btn {
+            background: linear-gradient(135deg, #9d4edd 0%, #5a189a 100%);
+            box-shadow: 0 5px 15px rgba(157, 78, 221, 0.3);
+        }
+        
+        @media (max-width: 1650px) {
+            .banner-container {
+                transform: scale(0.85);
+                transform-origin: top;
+            }
+            
+            .container {
+                overflow-x: auto;
+                padding: 20px 10px;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            .banner-container {
+                transform: scale(0.7);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .banner-container {
+                transform: scale(0.5);
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>LinkedIn Banner for Yogesh Patil</h1>
+        <p class="subtitle">Professional Android Developer banner with skill icons and contact information. Designed for LinkedIn banner dimensions (1584 × 396 pixels).</p>
+        
+        <div class="banner-container">
+            <div class="pattern-dots"></div>
+            <div class="floating-element floating-circle-1"></div>
+            <div class="floating-element floating-circle-2"></div>
+            
+            <div class="banner-content">
+                <div class="left-section">
+                    <div class="name-title-container">
+                        <h2 class="name">Yogesh Patil</h2>
+                        <h3 class="title">Android Developer</h3>
+                        <p class="title-tagline">Crafting exceptional mobile experiences</p>
+                    </div>
+                    
+                    <div class="skills-container">
+                        <h4 class="skills-title">
+                            <i class="fas fa-code"></i> Technical Skills
+                        </h4>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon java-icon">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <span class="skill-name">Java</span>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-icon kotlin-icon">
+                                    <i class="fas fa-k"></i>
+                                </div>
+                                <span class="skill-name">Kotlin</span>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-icon firebase-icon">
+                                    <i class="fas fa-fire"></i>
+                                </div>
+                                <span class="skill-name">Firebase</span>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-icon compose-icon">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <span class="skill-name">Jetpack Compose</span>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-icon android-icon">
+                                    <i class="fab fa-android"></i>
+                                </div>
+                                <span class="skill-name">Android Studio</span>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-icon" style="background: linear-gradient(135deg, #FF6B6B 0%, #EE5A24 100%);">
+                                    <i class="fas fa-plus"></i>
+                                </div>
+                                <span class="skill-name">More Skills</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="right-section">
+                    <div class="contact-info">
+                        <h4 class="contact-title">
+                            <i class="fas fa-address-card"></i> Contact Details
+                        </h4>
+                        
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">+91 6353546142</div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">yogeshpatilbmp@gmail.com</div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </div>
+                                <div class="contact-text">linkedin.com/in/yogeshpatil</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="android-badge">
+                    <i class="fab fa-android"></i>
+                    <span>Android Developer</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button class="btn theme-btn" onclick="changeTheme()">
+                <i class="fas fa-palette"></i> Change Theme
+            </button>
+            <button class="btn download-btn" onclick="downloadBanner()">
+                <i class="fas fa-download"></i> Download Banner
+            </button>
+        </div>
+    </div>
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script>
+        // Enhanced color schemes for the banner
+        const colorSchemes = [
+            {
+                name: "Professional Blue",
+                gradient: "linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%)",
+                accent: "#4ecdc4",
+                titleGradient: "linear-gradient(90deg, #fff 0%, #a5d8ff 100%)"
+            },
+            {
+                name: "Dark Purple",
+                gradient: "linear-gradient(135deg, #0c0b15 0%, #2d1b69 50%, #6d3bbf 100%)",
+                accent: "#9d4edd",
+                titleGradient: "linear-gradient(90deg, #fff 0%, #e0aaff 100%)"
+            },
+            {
+                name: "Tech Green",
+                gradient: "linear-gradient(135deg, #0a2e1d 0%, #1a5c3a 50%, #2e8b57 100%)",
+                accent: "#2a9d8f",
+                titleGradient: "linear-gradient(90deg, #fff 0%, #a7e6c3 100%)"
+            },
+            {
+                name: "Sunset Orange",
+                gradient: "linear-gradient(135deg, #2c0c0c 0%, #8b2a2a 50%, #e76f51 100%)",
+                accent: "#f4a261",
+                titleGradient: "linear-gradient(90deg, #fff 0%, #ffb4a2 100%)"
+            },
+            {
+                name: "Modern Gray",
+                gradient: "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
+                accent: "#e94560",
+                titleGradient: "linear-gradient(90deg, #fff 0%, #c2c2d6 100%)"
+            }
+        ];
+        
+        let currentScheme = 0;
+        
+        function changeTheme() {
+            currentScheme = (currentScheme + 1) % colorSchemes.length;
+            const scheme = colorSchemes[currentScheme];
+            
+            const banner = document.querySelector('.banner-container');
+            banner.style.background = scheme.gradient;
+            
+            // Update title color
+            document.querySelector('.title').style.color = scheme.accent;
+            document.querySelector('.name').style.background = scheme.titleGradient;
+            document.querySelector('.name').style.webkitBackgroundClip = "text";
+            document.querySelector('.name').style.webkitTextFillColor = "transparent";
+            
+            // Update contact title color
+            document.querySelector('.contact-title').style.color = scheme.accent;
+            
+            // Update contact icons background
+            const contactIcons = document.querySelectorAll('.contact-icon');
+            contactIcons.forEach(icon => {
+                icon.style.background = `linear-gradient(135deg, ${scheme.accent} 0%, ${darkenColor(scheme.accent, 30)} 100%)`;
+            });
+            
+            // Update Android badge background
+            const androidBadge = document.querySelector('.android-badge');
+            androidBadge.style.background = `rgba(255, 255, 255, 0.1)`;
+            
+            // Update floating circles
+            document.querySelector('.floating-circle-1').style.background = `rgba(${hexToRgb(scheme.accent)}, 0.15)`;
+            document.querySelector('.floating-circle-2').style.background = `rgba(${hexToRgb(scheme.accent)}, 0.2)`;
+            
+            // Update button text with theme name
+            document.querySelector('.theme-btn').innerHTML = `<i class="fas fa-palette"></i> ${scheme.name}`;
+        }
+        
+        // Helper function to darken a hex color
+        function darkenColor(color, percent) {
+            let num = parseInt(color.replace("#", ""), 16),
+                amt = Math.round(2.55 * percent),
+                R = (num >> 16) - amt,
+                G = (num >> 8 & 0x00FF) - amt,
+                B = (num & 0x0000FF) - amt;
+            
+            return "#" + (0x1000000 + (R < 255 ? R < 1 ? 0 : R : 255) * 0x10000 +
+                (G < 255 ? G < 1 ? 0 : G : 255) * 0x100 +
+                (B < 255 ? B < 1 ? 0 : B : 255)).toString(16).slice(1);
+        }
+        
+        // Helper function to convert hex to rgb
+        function hexToRgb(hex) {
+            let result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+            return result ? 
+                `${parseInt(result[1], 16)}, ${parseInt(result[2], 16)}, ${parseInt(result[3], 16)}` 
+                : "78, 205, 196";
+        }
+        
+        function downloadBanner() {
+            const banner = document.querySelector('.banner-container');
+            
+            // Temporarily hide the controls for a clean screenshot
+            const originalScale = banner.style.transform;
+            banner.style.transform = 'scale(1)';
+            
+            html2canvas(banner, {
+                scale: 3, // Higher scale for better quality
+                backgroundColor: null,
+                useCORS: true,
+                logging: false,
+                width: 1584,
+                height: 396,
+                windowWidth: 1584,
+                windowHeight: 396
+            }).then(canvas => {
+                // Reset the scale
+                banner.style.transform = originalScale;
+                
+                const link = document.createElement('a');
+                link.download = 'yogesh-patil-android-developer-banner.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+                
+                // Show temporary message
+                const originalText = document.querySelector('.download-btn').innerHTML;
+                document.querySelector('.download-btn').innerHTML = '<i class="fas fa-check"></i> Banner Downloaded!';
+                
+                setTimeout(() => {
+                    document.querySelector('.download-btn').innerHTML = originalText;
+                }, 2000);
+            });
+        }
+        
+        // Initialize with the first color scheme
+        window.onload = function() {
+            changeTheme();
+        };
+    </script>
+</body>
+</html>
